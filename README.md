@@ -2,11 +2,13 @@
 
 A playable online gallery of games, stories and art made by members in the BCNY STEAM Lab. Visitors can browse projects by age group and press play to run a member's Scratch game or p5.js sketch right on the page.
 
+[View](https://steam-lab-gules.vercel.app/)
+
 ![Screenshot of the STEAM Gallery](docs/homepage.png)
 
 ## Why I built it
 
-I'm a STEAM Lab instructor at BCNY, where I design and teach weekly STEAM classes (robotics, 3D printing, coding and fabrication) for students in grades 3 to 12. My members make some great things in Scratch and p5.js, but those projects usually end up scattered across separate accounts and links that nobody outside the STEAM makerspace ever sees.
+I'm a STEAM Lab instructor at BCNY, where I design and teach weekly STEAM classes (robotics, 3D printing, coding and fabrication) for students in grades 2 to 12. My members make some great things in Scratch and p5.js, but those projects usually end up scattered across separate accounts and links that nobody outside the STEAM makerspace ever sees.
 
 I built this gallery to give their work one home: a single page that families, staff and the students themselves can open to play each other's projects. 
 
