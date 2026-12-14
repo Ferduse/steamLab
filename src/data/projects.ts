@@ -23,6 +23,8 @@ export const projects: Project[] = [
   { kind: "scratch", title: "KIRBY!!!!", member: "JS", scratch: "https://scratch.mit.edu/projects/1321011469", group: "Explorers" },
   { kind: "scratch", title: "Cool Kid", member: "MW", scratch: "https://scratch.mit.edu/projects/1330623238", group: "Explorers" },
   { kind: "scratch", title: "My Kittys", member: "JS", scratch: "https://scratch.mit.edu/projects/1331574073", group: "Explorers" },
+  { kind: "scratch", title: "Catch food", member: "RD", scratch: "https://scratch.mit.edu/projects/1439586025", group: "Explorers" },
+
 
   // p5
   {kind: "p5",title: "My favorites", member: "BS", sketch: "https://editor.p5js.org/bcnymember/full/_JQUSJ08y", group: "Teens", thumbnail: bsTB,},
