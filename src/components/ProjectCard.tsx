@@ -1,18 +1,37 @@
+// draws one card in the gallery grid: the picture, the play button, the title and the member
 import type { Project } from "../types";
-import { getScratchId, getScratchThumbnail } from "../lib/scratch";
+import { getEmbedUrl, getThumbnail } from "../lib/project";
 
 interface ProjectCardProps {
   project: Project;
+  onPlay: (project: Project) => void;
 }
 
-export function ProjectCard({ project }: ProjectCardProps) {
-  const id = getScratchId(project.scratch);
+export function ProjectCard({ project, onPlay }: ProjectCardProps) {
+  const thumbnail = getThumbnail(project); 
+  const playable = getEmbedUrl(project) !== null;
 
   return (
-    <li>
-      {id && <img src={getScratchThumbnail(id)} alt="" />}
+    <li className="card">
+      <div className="stage">
+        {thumbnail ? (
+          <img src={thumbnail} alt="" />
+        ) : (
+          <div className="fallback">{project.title}</div>
+        )}
+        {playable && (
+          <button
+            type="button"
+            className="play"
+            aria-label={`Play ${project.title}`}
+            onClick={() => onPlay(project)}
+          >
+            <span className="dot">▶</span>
+          </button>
+        )}
+      </div>
       <h2>{project.title}</h2>
-      <p>by {project.member}</p>
+      <p className="by">by {project.member}</p>
     </li>
   );
 }

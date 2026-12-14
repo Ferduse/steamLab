@@ -1,78 +1,44 @@
-# React + TypeScript + Vite
+# STEAM Gallery
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A playable online gallery of games, stories and art made by members in the BCNY STEAM Lab. Visitors can browse projects by age group and press play to run a member's Scratch game or p5.js sketch right on the page.
 
-Currently, two official plugins are available:
+![Screenshot of the STEAM Gallery](docs/homepage.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Why I built it
 
-## React Compiler
+I'm a STEAM Lab instructor at BCNY, where I design and teach weekly STEAM classes (robotics, 3D printing, coding and fabrication) for students in grades 3 to 12. My members make some great things in Scratch and p5.js, but those projects usually end up scattered across separate accounts and links that nobody outside the STEAM makerspace ever sees.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+I built this gallery to give their work one home: a single page that families, staff and the students themselves can open to play each other's projects. 
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+## Features
 
-## Expanding the ESLint configuration
+- **Filter by age group:** tabs for All, Explorers, Juniors and Teens show only the projects from that group.
+- **Grouped by tool:** projects are split into Scratch and p5.js sections, each with a project count.
+- **Play in the page:** the play button opens a popup player that runs the project in an embedded frame. You can close it with the × button, the Esc key, or by clicking outside it, and the project stops when the popup closes.
+- **Automatic Scratch thumbnails:** a Scratch project only needs its link. The app works out the project ID and fetches its preview image from Scratch.
+- **Accessible basics:** a readable typeface (Atkinson Hyperlegible), labelled buttons for screen readers, and a native `dialog` element for the popup, which handles keyboard focus.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Tech stack
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- **React**
+- **TypeScript**
+- **Plain CSS** 
+- **Scratch** and the **p5.js web editor** for the embedded member projects
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## How it works
 
 ```
-
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+src/
+├── main.tsx              Starts the app and puts <App /> on the page
+├── App.tsx               The page: header, filter tabs, sections, popup
+├── App.css               All styles (colours, grid, cards, popup)
+├── types.ts              What a project looks like, and the group names
+├── data/projects.ts      The list of projects shown in the gallery
+├── assets/               Thumbnail images for p5.js sketches
+├── components/
+│   ├── ProjectCard.tsx   One card: thumbnail, play button, title, author
+│   └── Player.tsx        The popup player
+└── lib/
+    ├── project.ts        Picks the right helper for Scratch or p5
+    ├── scratch.ts        Scratch link: project ID, thumbnail and embed URLs
+    └── p5.ts             p5 editor link: embeddable "full" URL
