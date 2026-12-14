@@ -13,7 +13,7 @@ export const projects: Project[] = [
   { kind: "scratch", title: "Spooky Wizards", member: "JP", scratch: "https://scratch.mit.edu/projects/1388410859", group: "Explorers" },
   { kind: "scratch", title: "Scaredy Cat", member: "A", scratch: "https://scratch.mit.edu/projects/1396040285", group: "Explorers" },
   { kind: "scratch", title: "CR7", member: "RA", scratch: "https://scratch.mit.edu/projects/1389689318", group: "Explorers" },
-  { kind: "scratch", title: "Catch Titan Speakerman", member: "RA", scratch: "https://scratch.mit.edu/projects/1400264898", group: "Explorers" },
+  { kind: "scratch", title: "Catch Titan Speakerman", member: "RA", scratch: "https://scratch.mit.edu/projects/1451397757", group: "Explorers" },
   { kind: "scratch", title: "Run Away!", member: "JC", scratch: "https://scratch.mit.edu/projects/1391685813", group: "Explorers" },
   { kind: "scratch", title: "Christmas Bird", member: "JS", scratch: "https://scratch.mit.edu/projects/1448889307", group: "Explorers" },
   { kind: "scratch", title: "Catch foood", member: "JR", scratch: "https://scratch.mit.edu/projects/1440986109", group: "Explorers" },
