@@ -2,6 +2,8 @@
 
 A playable online gallery of games, stories and art made by members in the BCNY STEAM Lab. Visitors can browse projects by age group and press play to run a member's Scratch game or p5.js sketch right on the page.
 
+[View](https://steam-lab-gules.vercel.app/)
+
 ![Screenshot of the STEAM Gallery](docs/homepage.png)
 
 ## Why I built it
