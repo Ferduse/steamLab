@@ -28,7 +28,7 @@ export const projects: Project[] = [
   { kind: "scratch", title: "Catch the Bruder Figures", member: "JV", scratch: "https://scratch.mit.edu/projects/1398609541", group: "Explorers" },
   { kind: "scratch", title: "Foood", member: "JC", scratch: "https://scratch.mit.edu/projects/1438156883", group: "Explorers" },
   { kind: "scratch", title: "Catch the Fruits", member: "JP", scratch: "https://scratch.mit.edu/projects/1398612315", group: "Explorers" },
-
+  { kind: "scratch", title: "Catch the Snowballs", member: "JS", scratch: "https://scratch.mit.edu/projects/1452567176", group: "Explorers" },
 
   // p5
   {kind: "p5",title: "My favorites", member: "BS", sketch: "https://editor.p5js.org/bcnymember/full/_JQUSJ08y", group: "Teens", thumbnail: bsTB,},
