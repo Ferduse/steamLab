@@ -5,6 +5,7 @@ import osTB from "../assets/osTB.png";
 import kpTB from "../assets/kpTB.png";
 import mmTB from "../assets/mmTB.png";
 import kTB from "../assets/kTB.png";
+import twTB from "../assets/twTB.png";
 
 export const projects: Project[] = [
   // scratch 
@@ -26,6 +27,7 @@ export const projects: Project[] = [
   { kind: "scratch", title: "Catch food", member: "RD", scratch: "https://scratch.mit.edu/projects/1439586025", group: "Explorers" },
   { kind: "scratch", title: "Catch the Bruder Figures", member: "JV", scratch: "https://scratch.mit.edu/projects/1398609541", group: "Explorers" },
   { kind: "scratch", title: "Foood", member: "JC", scratch: "https://scratch.mit.edu/projects/1438156883", group: "Explorers" },
+  { kind: "scratch", title: "Catch the Fruits", member: "JP", scratch: "https://scratch.mit.edu/projects/1398612315", group: "Explorers" },
 
 
   // p5
@@ -35,5 +37,6 @@ export const projects: Project[] = [
   {kind: "p5",title: "Cool animation", member: "KP", sketch: "https://editor.p5js.org/bcnymember/full/qqlHcklky", group: "Juniors", thumbnail: kpTB,},
   {kind: "p5",title: "Straight Face", member: "MM", sketch: "https://editor.p5js.org/bcnymember/full/w1GpGTjCW", group: "Juniors", thumbnail: mmTB,},
   {kind: "p5",title: "Goal!", member: "K", sketch: "https://editor.p5js.org/bcnymember/full/QWUt4ih6v", group: "Teens", thumbnail: kTB,},
+  {kind: "p5",title: "Basketball Game!", member: "TW", sketch: "https://editor.p5js.org/bcnymember/full/B5uaRxef6", group: "Teens", thumbnail: twTB,},
 
 ];
